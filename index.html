@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Animarni | Plants Need Comfort</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Nunito',sans-serif;
+  background:linear-gradient(#f2f6f3,#ffffff);
+  color:#111;
+}
+
+nav{
+  background:#0f1111;
+  color:white;
+  padding:14px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav h1{margin:0;font-size:22px}
+nav span{font-size:13px;color:#9be7b1}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:24px;
+}
+
+.hero{
+  background:linear-gradient(135deg,#e6f4ea,#ffffff);
+  padding:40px;
+  border-radius:22px;
+  margin-bottom:40px;
+}
+.hero h2{font-size:34px;margin-top:0}
+
+.section-title{
+  font-size:26px;
+  margin:60px 0 20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:26px;
+}
+
+.card{
+  background:white;
+  border-radius:22px;
+  padding:20px;
+  box-shadow:0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  border-radius:16px;
+}
+
+.btn{
+  display:inline-block;
+  background:#2e7d32;
+  color:white;
+  padding:12px 22px;
+  border-radius:26px;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:10px;
+}
+
+.progress{
+  background:#eee;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:12px;
+}
+.progress div{
+  width:60%;
+  background:#ff9800;
+  color:white;
+  text-align:center;
+  font-size:12px;
+  padding:6px 0;
+}
+
+.options-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.option-card{
+  background:white;
+  border-radius:20px;
+  padding:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+form input, form select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:14px;
+  border:1px solid #ccc;
+}
+
+footer{
+  background:#0f1111;
+  color:white;
+  text-align:center;
+  padding:18px;
+  margin-top:80px;
+}
+
+html{scroll-behavior:smooth}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>Animarni</h1>
+  <span>Plants Need Comfort 🌱</span>
+</nav>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Smart Arduino-Based Gardening</h2>
+  <p>
+    Animarni creates intelligent gardening systems focused on plant comfort —
+    not guesswork. Using Arduino technology, we help plants receive the right care
+    at the right time.
+  </p>
+</div>
+
+<!-- WHY PLANTS NEED COMFORT -->
+<h2 class="section-title">Why “Plants Need Comfort”?</h2>
+<div class="card">
+<p>
+Plants suffer silently due to irregular watering, dry soil,
+and human forgetfulness. Comfort means stability — correct moisture,
+timing, and consistency. Animarni automates care like nature intended.
+</p>
+</div>
+
+<!-- OUR STORY -->
+<h2 class="section-title">Our Story</h2>
+<div class="card">
+<p>
+Animarni began as a school science project driven by curiosity.
+Today, it is evolving into a smart gardening initiative combining
+electronics, sustainability, and education.
+</p>
+</div>
+
+<!-- COMMON PROBLEMS -->
+<h2 class="section-title">Common Gardening Problems</h2>
+<div class="grid">
+  <div class="card">Overwatering & root damage</div>
+  <div class="card">Forgetting to water plants</div>
+  <div class="card">No idea about soil moisture</div>
+  <div class="card">Manual guess-based care</div>
+</div>
+
+<!-- WHY CHOOSE -->
+<h2 class="section-title">Why Choose Animarni?</h2>
+<div class="grid">
+  <div class="card">🌿 Plant-comfort-first logic</div>
+  <div class="card">⚙ Arduino-powered & transparent</div>
+  <div class="card">💧 Saves water</div>
+  <div class="card">🎓 Educational & practical</div>
+</div>
+
+<!-- HOW IT WORKS -->
+<h2 class="section-title">How Animarni Works</h2>
+<div class="grid">
+  <div class="card">1️⃣ Sensor reads soil moisture</div>
+  <div class="card">2️⃣ Arduino processes data</div>
+  <div class="card">3️⃣ Water triggered only if needed</div>
+  <div class="card">4️⃣ Plant remains stress-free</div>
+</div>
+
+<!-- PRODUCTS -->
+<h2 class="section-title">Our Products</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80">
+<h3>Plant Soil Moisture Sensor</h3>
+<p>Monitor soil conditions in real time.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80">
+<h3>Automated Gardening System</h3>
+<p>Complete sensor-based plant care.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80">
+<h3>Coming Soon</h3>
+<div class="progress"><div>In Progress</div></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80">
+<h3>Coming Soon</h3>
+<div class="progress"><div>In Progress</div></div>
+</div>
+
+</div>
+
+<!-- WHO IS THIS FOR -->
+<h2 class="section-title">Who Is This For?</h2>
+<div class="grid">
+  <div class="card">🏠 Home gardeners</div>
+  <div class="card">🌿 Balcony plant lovers</div>
+  <div class="card">🎓 Students & schools</div>
+  <div class="card">🏢 Offices & shops</div>
+</div>
+
+<!-- EDUCATIONAL -->
+<h2 class="section-title">Educational Value</h2>
+<div class="card">
+<p>
+Animarni kits teach Arduino, sensors, logic building,
+and real-world electronics through hands-on learning.
+</p>
+</div>
+
+<!-- OPTIONS -->
+<h2 class="section-title">Setup Options</h2>
+<div class="options-grid">
+  <div class="option-card"><h3>Single Plant</h3><p>₹350 – ₹450</p></div>
+  <div class="option-card"><h3>3–5 Plants</h3><p>Below ₹1500</p></div>
+  <div class="option-card"><h3>10+ Plants</h3><p>Below ₹4500</p></div>
+  <div class="option-card"><h3>Balcony Setup</h3><p>Outdoor automation</p></div>
+  <div class="option-card"><h3>Custom</h3><p>₹350 + ₹100 per pot</p></div>
+  <div class="option-card"><h3>Student Kit 🎓</h3><p>Below ₹800</p></div>
+</div>
+
+<!-- SAFETY -->
+<h2 class="section-title">Safety & Reliability</h2>
+<div class="grid">
+  <div class="card">Low voltage safe design</div>
+  <div class="card">Water-efficient system</div>
+  <div class="card">Tested on real plants</div>
+  <div class="card">Beginner-friendly</div>
+</div>
+
+<!-- FORM -->
+<h2 class="section-title">Tell Us About Your Plants</h2>
+<div class="card">
+<form>
+<input type="text" placeholder="Your Name">
+<input type="number" placeholder="Number of Plants">
+<select>
+<option>Indoor</option>
+<option>Balcony</option>
+<option>Outdoor</option>
+</select>
+<a class="btn" href="https://wa.me/917003716865">Send on WhatsApp</a>
+</form>
+</div>
+
+<!-- FAQ -->
+<h2 class="section-title">FAQs</h2>
+<div class="grid">
+  <div class="card">Does it need internet? → No</div>
+  <div class="card">Can beginners use it? → Yes</div>
+  <div class="card">Safe for plants? → Absolutely</div>
+  <div class="card">Customizable? → Yes</div>
+</div>
+
+<!-- TESTIMONIALS -->
+<h2 class="section-title">What People Say</h2>
+<div class="grid">
+  <div class="card">“My plants finally survive!”</div>
+  <div class="card">“Best Arduino learning project”</div>
+  <div class="card">“No more overwatering”</div>
+</div>
+
+<!-- ROADMAP -->
+<h2 class="section-title">Future Roadmap</h2>
+<div class="card">
+<p>
+Mobile app, data tracking, AI plant suggestions,
+and farm-scale automation.
+</p>
+</div>
+
+<!-- CEO -->
+<h2 class="section-title">Founder & CEO</h2>
+<div class="card">
+  <h3>Ankit Dey</h3>
+  <p>
+    Founder of Animarni, passionate about combining Arduino, automation,
+    and smart gardening. Believes plants deserve comfort, not just water.
+  </p>
+</div>
+
+<!-- FOUNDERS -->
+<h2 class="section-title">Other Founders</h2>
+<div class="options-grid">
+
+  <div class="option-card">
+    <h3>Contributer - Lakshya Puri (Technology)</h3>
+    <p>
+      Responsible for Arduino systems, sensor logic,
+      automation design, UI interface, and technical architecture
+      behind Animarni products.
+    </p>
+  </div>
+
+  <div class="option-card">
+    <h3>Founder – Agrim Tanwar (Plant Science)</h3>
+    <p>
+      Works on plant behavior analysis, soil health,
+      watering cycles, and plant-friendly automation.
+    </p>
+  </div>
+
+  <div class="option-card">
+    <h3>Founder – Atharv Thapliyal (Product & Innovation)</h3>
+    <p>
+      Develops new ideas, future products,
+      and innovative features for smart gardening.
+    </p>
+  </div>
+
+  <div class="option-card">
+    <h3>Founder – Dhwani Shekhar (Strategy & Growth)</h3>
+    <p>
+      Handles planning, scaling, branding,
+      and long-term vision of Animarni.
+    </p>
+  </div>
+<div class="option-card">
+    <h3>Employee - Kabir Singh (Finance Manager)</h3>
+    <p>
+      Manages correct prices for products. Make sures they are cost effective and affordable for all users.
+    </p>
+  </div>
+  <div class="option-card">
+  <h3>Employee - Virat (Chief Legal Head Officer)
+  </h3>
+  <p>
+    Oversees legal compliance, contracts, intellectual property,
+    and risk management to ensure Animarni operates safely,
+    ethically, and within all regulatory frameworks.
+  </p>
+</div>
+</div>
+
+<!-- VISION -->
+<h2 class="section-title">Our Vision</h2>
+<div class="card">
+<p>
+To build a future where plants are cared for intelligently,
+sustainably, and effortlessly.
+</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Animarni • Arduino-Based Smart Gardening
+</footer>
+
+</body>
+</html>
